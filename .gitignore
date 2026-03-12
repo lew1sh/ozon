@@ -1,0 +1,8 @@
+source_repo/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+model.pth
+predictions.csv
+submission.csv
+new_prediction.csv
